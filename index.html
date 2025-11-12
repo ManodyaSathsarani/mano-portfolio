@@ -1,0 +1,418 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+
+        <link rel="icon" type="image/png" href="assets/images/kp-logo.png">
+        <meta charset="UTF-8">
+        <meta name="author" content="Manodya Sathsarani,Full stack developer">
+        <meta name="keywords" content="Manodya Sathsarani">
+        <meta name="description" content="Hellow! Welcome to my portfolio.">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+        <!-- fontawesome-icons -->
+        <link rel="stylesheet" href="assets/lib/fontawesome/css/all.min.css">
+        <link rel="stylesheet" href="Styles//styles.css">
+
+        <!-- AOS CSS  -->
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    </head>
+    <body>
+        <!-- Header Section -->
+        <header id="header">
+            <div class="container">
+                <nav class="navbar">
+                    <a href="#home" class="logo">Manodya</a>
+                    <div class="menu-toggle" id="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                    <ul class="nav-links" id="nav-links">
+                        <li><a href="#home" class="active">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                         <li><a href="#assignments">Assignment</a></li>
+                         <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li>
+                            <!-- From Uiverse.io by Praashoo7 -->
+                            <label class="switch" id="mode-toggle">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                        </li>
+
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="row">
+                    <div class="hero-content">
+                         <div class = "container">
+            <h1>Hi, I'm</h1>
+            <h1>Manodya Sathsarani.</h1>
+        </div>
+                        
+                        <div class="hero-btn">
+                            <a href="#contact" class="btn">Hire Me</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Me</h2>
+                </div>
+                <div class="about-container" data-aos="fade-up">
+                    <div class="about-img">
+                        <img src="assets/images/image3.jpeg" height="600px" alt="About Me">
+                    </div>
+                    <div class="about-content">
+                        <h3>I'm Manodya... A student AS a IJSE</h3>
+                            <p>I studt at IJSE institute. i'm 21 yearsold and i live in Polonnaruwa.</p>
+                            
+                        <a href="#contact" class="btn">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+       <section id="skills">
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <i class="fa-solid fa-code fa-2x skill-icon frontend-icon"></i>
+            <h3>Front-End Development</h3>
+
+            <div class="tools-icons-row">
+                <i class="fa-brands fa-react" title="React.js"></i>
+                <i class="fa-brands fa-js" title="JavaScript"></i>
+                <i class="fa-brands fa-html5" title="HTML5"></i>
+                <i class="fa-brands fa-css3-alt" title="CSS3"></i>
+            </div>
+            <div class="skills-list">
+                <span class="skill-tag">HTML5 & CSS3</span>
+                <span class="skill-tag">JavaScript (ES6+)</span>
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">Tailwind CSS</span>
+                <span class="skill-tag">Responsive Design</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-server fa-2x skill-icon backend-icon"></i>
+            <h3>Back-End & Database</h3>
+
+            <div class="tools-icons-row">
+                <i class="fa-brands fa-java" title="Java"></i>
+                <i class="fa-brands fa-node-js" title="Node.js"></i>
+                <i class="fa-brands fa-python" title="Python"></i>
+                <i class="fa-solid fa-database" title="MySQL"></i>
+            </div>
+            <div class="skills-list">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">Node.js / Express</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">MongoDB</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-terminal fa-2x skill-icon os-tools-icon"></i>
+            <h3>OS & Tools (Linux Focus!)</h3>
+
+            <div class="tools-icons-row">
+                <i class="fa-brands fa-linux" title="Linux"></i>
+                <i class="fa-brands fa-git-alt" title="Git"></i>
+                <i class="fa-brands fa-docker" title="Docker"></i>
+                <i class="fa-brands fa-github" title="GitHub"></i>
+            </div>
+            <div class="skills-list">
+                <span class="skill-tag">Linux (Ubuntu/Arch)</span>
+                <span class="skill-tag">Git & GitHub</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">VS Code / JetBrains IDEs</span>
+                <span class="skill-tag">Shell Scripting (Bash)</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-compass-drafting fa-2x skill-icon design-icon"></i>
+            <h3>Design & Architecture</h3>
+
+            <div class="tools-icons-row">
+                <i class="fa-brands fa-figma" title="Figma"></i>
+                <i class="fa-solid fa-cubes" title="Architecture"></i>
+                <i class="fa-solid fa-object-group" title="UI/UX Design"></i>
+            </div>
+            <div class="skills-list">
+                <span class="skill-tag">UI/UX Design</span>
+                <span class="skill-tag">Figma</span>
+                <span class="skill-tag">MVC Architecture</span>
+                <span class="skill-tag">Layered Architecture</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="skills-carousel-container">
+        <div class="skills-carousel">
+            <div class="carousel-track">
+                <i class="fa-brands fa-react" title="React.js"></i>
+                <i class="fa-brands fa-java" title="Java"></i>
+                <i class="fa-brands fa-linux" title="Linux"></i>
+                <i class="fa-brands fa-python" title="Python"></i>
+                <i class="fa-brands fa-git-alt" title="Git"></i>
+                <i class="fa-solid fa-database" title="MySQL"></i>
+                <i class="fa-brands fa-node-js" title="Node.js"></i>
+                <i class="fa-brands fa-figma" title="Figma"></i>
+                <i class="fa-brands fa-docker" title="Docker"></i>
+                <i class="fa-brands fa-js" title="JavaScript"></i>
+                <i class="fa-brands fa-html5" title="HTML5"></i>
+                <i class="fa-brands fa-css3-alt" title="CSS3"></i>
+            </div>
+            <div class="carousel-track">
+                <i class="fa-brands fa-react" title="React.js"></i>
+                <i class="fa-brands fa-java" title="Java"></i>
+                <i class="fa-brands fa-linux" title="Linux"></i>
+                <i class="fa-brands fa-python" title="Python"></i>
+                <i class="fa-brands fa-git-alt" title="Git"></i>
+                <i class="fa-solid fa-database" title="MySQL"></i>
+                <i class="fa-brands fa-node-js" title="Node.js"></i>
+                <i class="fa-brands fa-figma" title="Figma"></i>
+                <i class="fa-brands fa-docker" title="Docker"></i>
+                <i class="fa-brands fa-js" title="JavaScript"></i>
+                <i class="fa-brands fa-html5" title="HTML5"></i>
+                <i class="fa-brands fa-css3-alt" title="CSS3"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="custom-shape-divider-bottom-1746899408">
+            </div>
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Projects</h2>
+                </div>
+                <div class="projects-container">
+                    <div class="project-item" data-aos="fade-up">
+                        <div class="project-img">
+                            <img src="assets/images/Group-chat.png" alt="Project 1">
+                        </div>
+                        <div class="project-info">
+                            <h4>Group Chat System</h4>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">Javascript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://pos-web-with-mvc.vercel.app/" title="View Live"><i class="fas fa-external-link-alt"></i> Live</a>
+                                <a href="https://github.com/ManodyaSathsarani/Client-char-group.git" title="View Code"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-item" data-aos="fade-up">
+                        <div class="project-img">
+                            <img src="assets/images/Driving-school.png" alt="Project 2">
+                        </div>
+                        <div class="project-info">
+                            <h4>Driving school System</h4>
+                            <div class="project-tags">
+                                <span class="project-tag">Java</span>
+                                <span class="project-tag">MySql</span>
+                                <span class="project-tag">Jasper Reports</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ManodyaSathsarani/Elite_driving_school.git" title="View Code"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-item" data-aos="fade-up">
+                        <div class="project-img">
+                            <img src="assets/images/Mano-handcraft.png" alt="Project 3">
+                        </div>
+                        <div class="project-info">
+                            <h4>Mano Handcraft System</h4>
+                            <div class="project-tags">
+                                <span class="project-tag">Java</span>
+                                <span class="project-tag">MySql</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ManodyaSathsarani/Mano_handcraft.git" title="View Code"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Assignments Section -->
+        <section id="assignments" class="assignments">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Assignments</h2>
+                </div>
+                <div class="assignments-container">
+                    <div class="assignment-item" data-aos="flip-left">
+                        <div class="hover-wrapper">
+                            <div class="assignment-header">
+                                <h4>
+                                    <a href="https://docs.google.com/document/d/1vsKRrsdr0KetPOolD3QaYarsDKB0SOxk/edit?usp=drive_link&ouid=105622040613496901842&rtpof=true&sd=true">Assignment 01</a>
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="assignment-item" data-aos="flip-left">
+                        <div class="hover-wrapper">
+                            <div class="assignment-header">
+                                <h4>
+                                    <a href="https://github.com/ManodyaSathsarani/Assignment1.git">Assignment 02</a>
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="assignment-item" data-aos="flip-left">
+                        <div class="hover-wrapper">
+                            <div class="assignment-header">
+                                <h4>
+                                    <a href="https://github.com/ManodyaSathsarani/Assignment2.git">Assignment 03</a>
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="assignment-item" data-aos="flip-left">
+                        <div class="hover-wrapper">
+                            <div class="assignment-header">
+                                <h4>
+                                    <a href="https://github.com/ManodyaSathsarani/Assignment3.git">Assignment 04</a>
+                                </h4>
+                            </div>
+                        </div>
+                    </div>
+                    
+        </section>
+
+        <!--Gallery Section-->
+         <section id="gallery" class="assignments">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Gallery</h2>
+                </div>
+                <div class="assignments-container">
+                    <img class="first" src="assets/images/image.png" alt="">
+                    <img class="first" src="assets/images/image5 (2).jpeg" alt="">
+                    <img class="first" src="assets/images/image4.jpeg" alt="">
+                    <img class="first" src="assets/images/image2.jpeg" alt="">
+                    <img class="first" src="assets/images/image6.jpeg" alt="">
+                    <img class="first" src="assets/images/image8.jpeg" alt="">
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Contact Me</h2>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info" data-aos="fade-right">
+                        <h3>Let's Connect</h3>
+                        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Location</h4>
+                                    <p>Sri Lanka</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Email</h4>
+                                    <p>manodyasathsarani2003@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Phone</h4>
+                                    <p>+94 782725110</p>
+                                </div>
+                            </div>
+                        </div>
+                        <h4>Follow Me</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" onclick="openLink('https://github.com/ManodyaSathsarani')"><i class="fa-brands fa-github" ></i></a>
+                              <a href="#" class="social-link" onclick="openLink('https://www.facebook.com/share/1EsmGppStD/?mibextid=wwXIfr')"><i class="fa-brands fa-facebook" ></i></a>
+
+                        </div>
+                    </div>
+                    <div class="contact-form" data-aos="fade-left">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" class="form-control" placeholder="Enter subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" class="form-control" placeholder="Enter your message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-bottom">
+                </div>
+            </div>
+        </footer>
+
+    </body>
+
+    <script src="Script//app.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+</html>
+
